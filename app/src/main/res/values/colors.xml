@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bleu_fond">#DCEAFB</color>
+    <color name="bleu_clavier">#1BA6C9</color>
+    <color name="bleu_bouton">#80B6F2</color>
+    <color name="bleu_texte">#1769D2</color>
+    <color name="rouge">#F0727A</color>
+    <color name="noir">#000000</color>
+    <color name="blanc">#FFFFFF</color>
+</resources>
